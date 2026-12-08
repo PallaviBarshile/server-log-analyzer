@@ -1,0 +1,7 @@
+GET /home 200
+GET /home?x=1 404
+POST /login 500
+GET /about 200
+GET /login 403
+GET /home 200
+bad line
